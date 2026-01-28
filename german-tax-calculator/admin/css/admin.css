@@ -1,0 +1,140 @@
+/**
+ * German Tax Calculator - Admin Styles
+ */
+
+.gtc-admin-wrap {
+    max-width: 1200px;
+}
+
+.gtc-admin-wrap h1 {
+    margin-bottom: 20px;
+}
+
+.gtc-section-title {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    color: #1d2327;
+}
+
+.gtc-section-title:first-of-type {
+    border-top: none;
+    margin-top: 20px;
+}
+
+.gtc-tax-year-form .form-table th {
+    width: 250px;
+}
+
+.gtc-tax-year-form input[type="number"] {
+    text-align: right;
+}
+
+.gtc-tax-year-form .regular-text {
+    width: 150px;
+}
+
+.gtc-tax-year-form .small-text {
+    width: 80px;
+}
+
+/* Status badges */
+.gtc-status-active {
+    display: inline-block;
+    padding: 3px 8px;
+    background: #00a32a;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.gtc-status-inactive {
+    display: inline-block;
+    padding: 3px 8px;
+    background: #dba617;
+    color: #fff;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+/* Overview table */
+.gtc-overview .wp-list-table {
+    margin-top: 15px;
+}
+
+.gtc-overview .wp-list-table th,
+.gtc-overview .wp-list-table td {
+    vertical-align: middle;
+}
+
+/* Edit form */
+.gtc-edit-form {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    margin-top: 20px;
+}
+
+.gtc-edit-form h2 {
+    margin-top: 0;
+}
+
+.gtc-edit-form > .button {
+    margin-bottom: 20px;
+}
+
+/* Help section */
+.gtc-help-section {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    margin-top: 20px;
+}
+
+.gtc-help-section code {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #f0f0f1;
+    font-size: 14px;
+}
+
+.gtc-help-section h2 {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.gtc-help-section h2:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+.gtc-help-section .wp-list-table {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* Delete button styling */
+.button-link-delete {
+    color: #b32d2e !important;
+    border-color: #b32d2e !important;
+}
+
+.button-link-delete:hover {
+    background: #b32d2e !important;
+    color: #fff !important;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 782px) {
+    .gtc-tax-year-form .form-table th {
+        width: 100%;
+    }
+
+    .gtc-tax-year-form .regular-text,
+    .gtc-tax-year-form .small-text {
+        width: 100%;
+        max-width: 200px;
+    }
+}
